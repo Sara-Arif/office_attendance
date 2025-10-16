@@ -1,0 +1,10 @@
+<resources>
+    <string-array name="country_codes">
+        <item>+1 (US)</item>
+        <item>+91 (India)</item>
+        <item>+44 (UK)</item>
+        <item>+61 (Australia)</item>
+        <item>+971 (UAE)</item>
+        <!-- Add more -->
+    </string-array>
+</resources>

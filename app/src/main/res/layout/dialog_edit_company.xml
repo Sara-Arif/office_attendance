@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/etEditCompanyId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Company ID"
+            android:minHeight="48dp"
+
+            android:enabled="true"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etEditCompanyName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+
+
+            android:hint="Company Name"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/etMobile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+
+            android:hint="Mobile"
+            android:inputType="phone" />
+
+        <EditText
+            android:id="@+id/etEditEmail"
+            android:layout_width="match_parent"
+            android:minHeight="48dp"
+
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:id="@+id/etEditAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+
+            android:hint="Address"
+            android:inputType="textPostalAddress" />
+
+        <EditText
+            android:id="@+id/etEditPunchInTime"
+            android:minHeight="48dp"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Punch In Time"
+            android:inputType="time" />
+
+        <EditText
+            android:id="@+id/etEditPunchOutTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Punch Out Time"
+            android:minHeight="48dp"
+
+            android:inputType="time" />
+
+        <EditText
+            android:id="@+id/etEditGraceTime"
+            android:layout_width="match_parent"
+            android:minHeight="48dp"
+
+            android:layout_height="wrap_content"
+            android:hint="Grace Time (minutes)"
+            android:inputType="number" />
+        <EditText
+            android:id="@+id/etEditLatitude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+
+            android:hint="Latitude"
+            android:inputType="numberDecimal"
+            android:padding="8dp" />
+
+        <EditText
+            android:id="@+id/etEditLongitude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="Longitude"
+            android:inputType="numberDecimal"
+            android:padding="8dp" />
+
+
+        <Button
+            android:id="@+id/btnUpdateCompany"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Company"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>

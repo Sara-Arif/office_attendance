@@ -1,0 +1,11 @@
+<resources>
+
+    <!-- Strings -->
+    <string name="app_name">verify</string>
+    <string-array name="roles_array">
+        <item>Staff</item>
+        <item>Admin</item>
+    </string-array>
+</resources>
+
+
